@@ -1,0 +1,30 @@
+{
+  "name": "factdiver",
+  "displayName": "FactDiver",
+  "version": "0.2.1",
+  "description": "Ask a question. Check a number. See the source. Claude finds public data, writes the SQL and shows you the source and the rows.",
+  "author": {
+    "name": "Nik Marchenko",
+    "url": "https://factdiver.com"
+  },
+  "homepage": "https://factdiver.com/mcp",
+  "repository": "https://github.com/nikmarch/factdiver",
+  "license": "MIT",
+  "keywords": [
+    "statistics",
+    "fact-check",
+    "open-data",
+    "duckdb",
+    "mcp"
+  ],
+  "userConfig": {
+    "factdiver_token": {
+      "type": "string",
+      "title": "FactDiver token",
+      "description": "Make one at https://factdiver.com/mcp. Leave empty to only search and describe tables.",
+      "sensitive": true,
+      "required": false
+    }
+  },
+  "privacyPolicyUrl": "https://factdiver.com/privacy"
+}

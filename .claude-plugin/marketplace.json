@@ -1,0 +1,14 @@
+{
+  "name": "factdiver",
+  "description": "FactDiver for Claude Code",
+  "owner": {
+    "name": "nikmarch"
+  },
+  "plugins": [
+    {
+      "name": "factdiver",
+      "source": "./plugins/factdiver",
+      "description": "Ask a question. Check a number. See the source. Claude finds public data, writes the SQL and shows you the source and the rows."
+    }
+  ]
+}

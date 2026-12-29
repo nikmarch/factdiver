@@ -18,18 +18,16 @@ claude plugin marketplace add nikmarch/factdiver
 claude plugin install factdiver@factdiver
 ```
 
-Searching tables needs no account. Running SQL and sharing results need a token from
-https://factdiver.com/mcp. To set it, run this in Claude Code:
-
-```
-/plugin configure factdiver@factdiver
-```
+Searching tables needs no account. Running SQL and sharing results need you to sign in:
+run `/mcp` in Claude Code, pick factdiver and choose Authenticate. Your browser opens; allow
+it and sign in with Google.
 
 Then ask, for example: "Check this number: US unemployment was 4.1% in June 2025."
 
 ## Other MCP clients
 
-The server is `https://api.factdiver.com/mcp` (Streamable HTTP):
+The server is `https://api.factdiver.com/mcp` (Streamable HTTP). A client that supports OAuth
+asks you to sign in. For one that does not, make a token at https://factdiver.com/mcp:
 
 ```json
 {

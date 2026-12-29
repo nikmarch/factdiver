@@ -3,10 +3,7 @@
     "factdiver": {
       "type": "http",
       "url": "https://api.factdiver.com/mcp",
-      "timeout": 630000,
-      "headers": {
-        "Authorization": "Bearer ${user_config.factdiver_token}"
-      }
+      "timeout": 630000
     }
   }
 }

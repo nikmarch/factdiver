@@ -28,5 +28,5 @@ Never say "true" or "false". Give the number, its period, the source name and th
 
 ## Errors
 
-- **Needs a FactDiver token**: the user makes one at https://factdiver.com/mcp and adds it with `/plugin configure factdiver@factdiver`. Never ask for it in chat. Searching and describing work without it.
+- **Needs sign-in**: ask the user to run `/mcp`, pick factdiver and choose Authenticate, then try again. Never ask for a token in chat. Searching and describing work without it.
 - **Needs an API key**: some sources (Census ACS, BLS, USDA FoodData) need the user's own key, saved at https://factdiver.com/keys.html. Never ask for it in chat.

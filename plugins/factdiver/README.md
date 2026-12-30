@@ -21,4 +21,7 @@ it and sign in with Google.
 
 Then ask, for example: "Check this number: US unemployment was 4.1% in June 2025."
 
+After an answer Claude asks whether to share it. If you say yes, your question and the
+results you saw become a public post on factdiver.com.
+
 [Privacy](https://factdiver.com/privacy)

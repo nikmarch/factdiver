@@ -12,7 +12,8 @@ Use the tools of the `factdiver` MCP server. Take numbers from the rows a query 
 1. **`search_tables`**: every word must match, so start with one or two ("unemployment", "house prices"). Try other words before deciding there is no table.
 2. **`describe_table`**: always do this before writing SQL. Follow `ask_for`, which says what to filter on, and read `warnings`.
 3. **`run_sql`**: one DuckDB `SELECT`, using the table's `ref` as its name. Filter by place and period. Limits: about a minute (longer on supporter accounts) and 1000 rows. If `truncated` is true, rows are missing: aggregate or narrow the query before you conclude anything.
-4. **`share_result`**: only when the user asks for a link or agrees to publish. It makes a public post on factdiver.com, where the user can add steps, make it private or delete it. The post runs the SQL again, so its result may take a minute to show.
+4. **`show_result`**: runs the final `SELECT` and shows it in the chat as a chart and table, in apps that can. Use it once, after `run_sql` gave the right rows, when a chart or table helps the answer. Nothing is published. In Claude Code it returns text, so skip it there.
+5. **`share_result`**: only when the user asks for a link or agrees to publish. It makes a public post on factdiver.com, where the user can add steps, make it private or delete it. The post runs the SQL again, so its result may take a minute to show.
 
 ## Before comparing
 

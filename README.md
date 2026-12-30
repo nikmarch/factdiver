@@ -47,7 +47,7 @@ asks you to sign in. For one that does not, make a token at https://factdiver.co
 - `describe_table` shows its columns and caveats.
 - `run_sql` runs one read-only DuckDB `SELECT`.
 - `show_result` runs a query and shows a chart and table in the chat, in Claude on the web and Claude Desktop. Nothing is published.
-- `share_result` publishes a question and its SQL as a public post on factdiver.com.
+- `share_result` publishes a question and the results you got as a public post on factdiver.com. Claude asks you first.
 
 ## Changing the plugin
 

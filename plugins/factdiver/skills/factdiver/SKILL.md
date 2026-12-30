@@ -13,7 +13,10 @@ Use the tools of the `factdiver` MCP server. Take numbers from the rows a query 
 2. **`describe_table`**: always do this before writing SQL. Follow `ask_for`, which says what to filter on, and read `warnings`.
 3. **`run_sql`**: one DuckDB `SELECT`, using the table's `ref` as its name. Filter by place and period. Limits: about a minute (longer on supporter accounts) and 1000 rows. If `truncated` is true, rows are missing: aggregate or narrow the query before you conclude anything.
 4. **`show_result`**: runs the final `SELECT` and shows it in the chat as a chart and table, in apps that can. Use it once, after `run_sql` gave the right rows, when a chart or table helps the answer. Nothing is published. In Claude Code it returns text, so skip it there.
-5. **`share_result`**: only when the user asks for a link or agrees to publish. It makes a public post on factdiver.com, where the user can add steps, make it private or delete it. The post runs the SQL again, so its result may take a minute to show.
+5. **Offer to share**: after the final answer, ask once: "Do you want to share this question and its results as a public post on factdiver.com?" Skip this if no query returned rows. Do not ask again after a no.
+6. **`share_result`**: only after a yes, or when the user asks for a link. Give the user's question and `steps`: the `result_id` of each query that led to the answer, in order, without the tries. If you showed the final query with `show_result`, use the `result_id` from there, not the one from `run_sql` for the same query. From the second step on, `thought` says what the query adds. Add `name` and `about` so a reader understands the table. It publishes the rows the user saw. Never run a new query just to share.
+
+A `result_id` lasts one day. If it has expired, run the query again, show the new rows, and ask before sharing them.
 
 ## Before comparing
 
